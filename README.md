@@ -1,4 +1,4 @@
-## Hi there <img src="URL_DIRECTA_DEL_GIF" width="24" alt="Casper" />
+## Hi there <img src="[URL_DIRECTA_DEL_GI](https://klipy.com/gifs/casper-adwd)" width="24" alt="Casper" />
 
 <!--
 **MiliCarmona/MiliCarmona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
